@@ -1,0 +1,20 @@
+:root{--navy:#0b2a4a;--gold:#f2b705}
+body{min-height:100vh;background:linear-gradient(rgba(244,247,252,.9),rgba(244,247,252,.9)),url('../images/bg_app.jpg') center/cover fixed}
+body:has(#login_section){background:linear-gradient(rgba(11,42,74,.65),rgba(11,42,74,.65)),url('../images/bg_login.jpg') center/cover fixed!important}
+.row{margin-left:0;margin-right:0}
+#header{background:var(--navy);color:#fff;padding:18px;text-align:center;border-bottom:4px solid var(--gold)}
+#header h2{font-size:clamp(1.1rem,3.5vw,2rem);margin:0}
+#header h2 i{font-style:normal;font-weight:700}
+.navbar{background:#fff!important;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.nav-link{color:var(--navy)!important;font-weight:600;cursor:pointer}
+#login_section{margin-top:9vh;padding:0 16px}
+#login_form{max-width:380px;background:rgba(255,255,255,.95);padding:28px;border-radius:16px;border-top:5px solid var(--gold);box-shadow:0 12px 32px rgba(0,0,0,.35)}
+#login_form button{width:100%}
+.card,.table,.dropdown-menu{background:#fff;border-radius:10px;box-shadow:0 4px 14px rgba(11,42,74,.1)}
+.btn{border-radius:8px}
+.btn-primary{background:var(--navy);border-color:var(--navy)}
+.btn-primary:hover{background:#14467a;border-color:#14467a}
+.form-control{border-radius:8px}
+h4{color:var(--navy);font-weight:700}
+#card_row{margin-left:0;padding:0 12px}
+@media print{body{background:#fff!important}}
